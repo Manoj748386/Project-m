@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Parking Slot Management</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Parking Slot Management</h1>
+
+        <div class="form">
+            <input id="vehicleNumber" type="text" placeholder="Enter vehicle number">
+            <button onclick="parkVehicle()">Park Vehicle</button>
+        </div>
+
+        <div class="summary">
+            <div>Total Slots: <span id="total">0</span></div>
+            <div>Available: <span id="available">0</span></div>
+            <div>Occupied: <span id="occupied">0</span></div>
+        </div>
+
+        <div id="slots" class="slots"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
